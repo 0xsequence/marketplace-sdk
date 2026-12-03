@@ -24,7 +24,7 @@
 		"@xstate/store": "catalog:",
 		"react": "catalog:",
 		"react-dom": "catalog:",
-		"react-router": "^7.11.0",
+		"react-router": "^7.18.5",
 		"tailwindcss": "catalog:",
 		"viem": "catalog:",
 		"wagmi": "catalog:"
